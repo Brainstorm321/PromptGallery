@@ -1,6 +1,22 @@
 // prompts.js - public prompt gallery data.
 window.PROMPTS = [
   {
+    "id": "prompt-mwy8bjcb",
+    "title": "Untitled",
+    "titleZh": "丑萌涂鸦插画",
+    "author": "@姜戈AI办公",
+    "category": "concept",
+    "type": "Image",
+    "tags": [
+      "portrait",
+      "concept"
+    ],
+    "image": "assets/images/untitled-mwy8bjcg.png",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "丑萌涂鸦插画：线条杂乱随性，比例透视扭曲，五官夸张滑稽。颜色涂出边界、上色不均，点缀无意义碎线条。背景简约漫画风，整体敷衍随性，拒绝真实精致。"
+  },
+  {
     "id": "prompt-mwy8lafc",
     "title": "Untitled",
     "titleZh": "产品分解动画",
@@ -14,21 +30,6 @@ window.PROMPTS = [
     "image": "assets/images/untitled-mwy8lafd.gif",
     "prompt": "",
     "promptZh": "产品分解动画：保留主体原有造型比例和材质细节，将外壳/核心部件/连接件逐层拆解，按结构轴进行逻辑分离排布。部件间保持清晰层级与合理间距，突出科技感与工业设计感。"
-  },
-  {
-    "id": "prompt-mwy8bjcb",
-    "title": "Untitled",
-    "author": "@姜戈AI办公",
-    "category": "concept",
-    "type": "Image",
-    "tags": [
-      "portrait",
-      "concept"
-    ],
-    "image": "assets/images/untitled-mwy8bjcg.png",
-    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
-    "prompt": "",
-    "promptZh": "丑萌涂鸦插画：线条杂乱随性，比例透视扭曲，五官夸张滑稽。颜色涂出边界、上色不均，点缀无意义碎线条。背景简约漫画风，整体敷衍随性，拒绝真实精致。"
   },
   {
     "id": "prompt-msxo9dql",
