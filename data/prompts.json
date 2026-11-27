@@ -1,5 +1,21 @@
 [
   {
+    "id": "prompt-mwy8lafc",
+    "title": "Untitled",
+    "titleZh": "产品分解动画",
+    "author": "@姜戈AI办公",
+    "category": "concept",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "product",
+      "commercial"
+    ],
+    "image": "assets/images/untitled-mwy8lafd.gif",
+    "prompt": "",
+    "promptZh": "产品分解动画：保留主体原有造型比例和材质细节，将外壳/核心部件/连接件逐层拆解，按结构轴进行逻辑分离排布。部件间保持清晰层级与合理间距，突出科技感与工业设计感。"
+  },
+  {
     "id": "prompt-mwy8bjcb",
     "title": "Untitled",
     "author": "@姜戈AI办公",
