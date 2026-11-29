@@ -1,5 +1,45 @@
 [
   {
+    "id": "prompt-mx2hxjs1",
+    "title": "Untitled",
+    "titleZh": "天空之城",
+    "author": "@清希AI笔记",
+    "category": [
+      "scene",
+      "design"
+    ],
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2hxjs2.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW6m6esxd1",
+    "prompt": "",
+    "promptZh": "将上传的城市照片改造成“重力折城”。保留近景街道、行人、车辆、店铺和主建筑的真实摄影质感，不改变人物身份与动作。选择画面中一条最明确的道路或建筑轴线，让远处城市从真实地面开始缓慢向上弯曲，最终像一张连续而厚重的城市地毯折向天空；弯曲必须沿原道路延展，建筑仍垂直于各自局部地面，窗户、路灯、车辆和阴影遵守同一空间曲率。近景保持正常重力，越远曲率越明显，衔接连续，没有断层。使用电影级广角摄影、真实雾霾和光照，产生巨大但可信的空间错觉。不要镜像城市、漂浮建筑、科幻飞船、拼贴边框、随机文字或廉价旋涡。"
+  },
+  {
+    "id": "prompt-mx2hbp8k",
+    "title": "Untitled",
+    "titleZh": "透视广角",
+    "author": "@清希AI笔记",
+    "category": [
+      "scene",
+      "design"
+    ],
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2hbp8k.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW7aTmKdfi",
+    "prompt": "",
+    "promptZh": "**透视广角**\n\n将上传照片改造成“同一时空的四季玻璃切片”。完整保留原照片的人物、道路、水面、建筑、山体、机位与透视，把画面沿纵深自然划分为四个相邻的透明空间切片，而不是四宫格。四个区域依次呈现春、夏、秋、冬：春季嫩芽与花瓣，夏季浓绿与湿润阳光，秋季金黄落叶，冬季薄雪与冷雾。季节边界采用极薄、几乎看不见的玻璃折射线，地面、道路、水岸和建筑必须连续贯通，人物只能保留一个并跨越真实空间，不能复制。四季拥有各自准确的色温、植被和空气质感，但共享同一个太阳方向和透视消失点。整体是高级旅行摄影与艺术装置的结合，真实、克制、令人一眼看懂。不要四张拼图、硬切色块、重复人物、节日装饰、文字和水印。"
+  },
+  {
     "id": "prompt-mx27kom4",
     "title": "Untitled",
     "titleZh": "修复旧物",

@@ -1,6 +1,44 @@
 // prompts.js - public prompt gallery data.
 window.PROMPTS = [
   {
+    "id": "prompt-mx2hxjs1",
+    "title": "Untitled",
+    "titleZh": "天空之城",
+    "author": "@清希AI笔记",
+    "category": [
+      "scene",
+      "design"
+    ],
+    "type": "Image",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2hxjs2.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW6m6esxd1",
+    "prompt": "",
+    "promptZh": "将上传的城市照片改造成“重力折城”。保留近景街道、行人、车辆、店铺和主建筑的真实摄影质感，不改变人物身份与动作。选择画面中一条最明确的道路或建筑轴线，让远处城市从真实地面开始缓慢向上弯曲，最终像一张连续而厚重的城市地毯折向天空；弯曲必须沿原道路延展，建筑仍垂直于各自局部地面，窗户、路灯、车辆和阴影遵守同一空间曲率。近景保持正常重力，越远曲率越明显，衔接连续，没有断层。使用电影级广角摄影、真实雾霾和光照，产生巨大但可信的空间错觉。不要镜像城市、漂浮建筑、科幻飞船、拼贴边框、随机文字或廉价旋涡。"
+  },
+  {
+    "id": "prompt-mx2hbp8k",
+    "title": "Untitled",
+    "titleZh": "透视广角",
+    "author": "@清希AI笔记",
+    "category": [
+      "scene",
+      "design"
+    ],
+    "type": "Image",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2hbp8k.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW7aTmKdfi",
+    "prompt": "",
+    "promptZh": "**透视广角**\n\n将上传照片改造成“同一时空的四季玻璃切片”。完整保留原照片的人物、道路、水面、建筑、山体、机位与透视，把画面沿纵深自然划分为四个相邻的透明空间切片，而不是四宫格。四个区域依次呈现春、夏、秋、冬：春季嫩芽与花瓣，夏季浓绿与湿润阳光，秋季金黄落叶，冬季薄雪与冷雾。季节边界采用极薄、几乎看不见的玻璃折射线，地面、道路、水岸和建筑必须连续贯通，人物只能保留一个并跨越真实空间，不能复制。四季拥有各自准确的色温、植被和空气质感，但共享同一个太阳方向和透视消失点。整体是高级旅行摄影与艺术装置的结合，真实、克制、令人一眼看懂。不要四张拼图、硬切色块、重复人物、节日装饰、文字和水印。"
+  },
+  {
     "id": "prompt-mx27kom4",
     "title": "Untitled",
     "titleZh": "修复旧物",
@@ -131,7 +169,7 @@ window.PROMPTS = [
       "concept",
       "design"
     ],
-    "image": "assets/images/untitled-mwy90hvj.png",
+    "image": "assets/images/untitled-mwy90hvj.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "保留产品原始细节，在内部元件添加橙蓝双色动态光效，周围分布粒子与动态线条，高饱和度强光晕。16：9"
@@ -146,7 +184,7 @@ window.PROMPTS = [
     "tags": [
       "portrait"
     ],
-    "image": "assets/images/untitled-mwy9ajas.png",
+    "image": "assets/images/untitled-mwy9ajas.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "2026世界杯观众席纪实截图，抓拍年轻女球迷日常状态。保留轻微面部不对称与皮肤纹理，呈现赛事转播画质与赛场顶光效果。 16：9"
@@ -165,7 +203,7 @@ window.PROMPTS = [
       "scene",
       "design"
     ],
-    "image": "assets/images/untitled-mwy9kusa.gif",
+    "image": "assets/images/untitled-mwy9kusa.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "AI航拍视频：移除所有辅助标记，以FPV视角一镜到底沿指定路径运动。建筑结构清晰，运动顺滑稳定，空间连续不重复"
@@ -184,7 +222,7 @@ window.PROMPTS = [
       "portrait",
       "scene"
     ],
-    "image": "assets/images/untitled-mwy9vtjn.gif",
+    "image": "assets/images/untitled-mwy9vtjn.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "邮票动画视频：含四步流程 - ①吉卜力风格转绘 ②固定镜头制作（微风树叶/云朵飘动）③风格转换 ④添加邮票边框蒙版。"
@@ -199,7 +237,7 @@ window.PROMPTS = [
     "tags": [
       "design"
     ],
-    "image": "assets/images/untitled-mwy8thjj.png",
+    "image": "assets/images/untitled-mwy8thjj.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "黑白手绘线稿：用自由准确的黑色线条勾勒产品轮廓，强调外轮廓线与结构转折线。可加辅助线表现体积空间，白底黑线，呈现工业设计草图的专业手绘感。"
@@ -215,7 +253,7 @@ window.PROMPTS = [
       "product",
       "commercial"
     ],
-    "image": "assets/images/untitled-mwy8lafd.gif",
+    "image": "assets/images/untitled-mwy8lafd.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "产品分解动画：保留主体原有造型比例和材质细节，将外壳/核心部件/连接件逐层拆解，按结构轴进行逻辑分离排布。部件间保持清晰层级与合理间距，突出科技感与工业设计感。"
@@ -231,7 +269,7 @@ window.PROMPTS = [
       "portrait",
       "concept"
     ],
-    "image": "assets/images/untitled-mwy8bjcg.png",
+    "image": "assets/images/untitled-mwy8bjcg.webp",
     "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
     "prompt": "",
     "promptZh": "丑萌涂鸦插画：线条杂乱随性，比例透视扭曲，五官夸张滑稽。颜色涂出边界、上色不均，点缀无意义碎线条。背景简约漫画风，整体敷衍随性，拒绝真实精致。"
