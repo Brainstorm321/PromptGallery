@@ -1,5 +1,129 @@
 [
   {
+    "id": "prompt-mx264ebh",
+    "title": "Untitled",
+    "titleZh": "产品转手绘",
+    "author": "@清希AI笔记",
+    "category": "design",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mx264ebi.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "智能提取目标物体的空间透视与三维轮廓，一键转化为极具机械美感的工业设计黑白概念线稿。精准勾勒复杂的空气动力学边缘、机械传动部件与装配接缝。在背景自动生成专业的流体力学辅助线、透视网格及尺寸标注排版。采用精准的马克笔触与轻微的灰阶排线表现截面体积，呈现顶级工业设计师的手绘蓝图质感。"
+  },
+  {
+    "id": "prompt-mx25tbsn",
+    "title": "Untitled",
+    "titleZh": "模糊转高清",
+    "author": "@清希AI笔记",
+    "category": "design",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mx25tbso.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "智能识别并彻底抹除画面中的破坏性杂物及其投射的混乱阴影，激活AI像素级重绘算法，深度解析并完美延展被遮挡的背景实景（如高难度几何印花、编织纹等）。强制补齐全局光照逻辑，无缝重建环境的光影（如树叶密投）。确保填补区域与原始画面在纹理、透视与光照上达成100%的物理级统一，拒绝任何PS涂抹痕迹。"
+  },
+  {
+    "id": "prompt-mwy90hvg",
+    "title": "Untitled",
+    "titleZh": "酷炫光效",
+    "author": "@姜戈AI办公",
+    "category": [
+      "concept",
+      "design"
+    ],
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "concept",
+      "design"
+    ],
+    "image": "assets/images/untitled-mwy90hvj.png",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "保留产品原始细节，在内部元件添加橙蓝双色动态光效，周围分布粒子与动态线条，高饱和度强光晕。16：9"
+  },
+  {
+    "id": "prompt-mwy9ajaq",
+    "title": "Untitled",
+    "titleZh": "世界杯观赛",
+    "author": "@姜戈AI办公",
+    "category": "portrait",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "portrait"
+    ],
+    "image": "assets/images/untitled-mwy9ajas.png",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "2026世界杯观众席纪实截图，抓拍年轻女球迷日常状态。保留轻微面部不对称与皮肤纹理，呈现赛事转播画质与赛场顶光效果。 16：9"
+  },
+  {
+    "id": "ai",
+    "title": "Untitled",
+    "titleZh": "AI航拍视频",
+    "author": "@姜戈AI办公",
+    "category": [
+      "scene",
+      "concept"
+    ],
+    "type": "Video",
+    "access": "Free",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mwy9kusa.gif",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "AI航拍视频：移除所有辅助标记，以FPV视角一镜到底沿指定路径运动。建筑结构清晰，运动顺滑稳定，空间连续不重复"
+  },
+  {
+    "id": "prompt-mwy9vtjl",
+    "title": "Untitled",
+    "titleZh": "邮票动画视频",
+    "author": "@姜戈AI办公",
+    "category": [
+      "portrait",
+      "scene"
+    ],
+    "type": "Video",
+    "access": "Free",
+    "tags": [
+      "portrait",
+      "scene"
+    ],
+    "image": "assets/images/untitled-mwy9vtjn.gif",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "邮票动画视频：含四步流程 - ①吉卜力风格转绘 ②固定镜头制作（微风树叶/云朵飘动）③风格转换 ④添加邮票边框蒙版。"
+  },
+  {
+    "id": "prompt-mwy8thjg",
+    "title": "Untitled",
+    "titleZh": "黑白手绘线稿",
+    "author": "@姜戈AI办公",
+    "category": "design",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mwy8thjj.png",
+    "originalUrl": "https://weixin.qq.com/sph/ASvet3N6tk",
+    "prompt": "",
+    "promptZh": "黑白手绘线稿：用自由准确的黑色线条勾勒产品轮廓，强调外轮廓线与结构转折线。可加辅助线表现体积空间，白底黑线，呈现工业设计草图的专业手绘感。"
+  },
+  {
     "id": "prompt-mwy8lafc",
     "title": "Untitled",
     "titleZh": "产品分解动画",
