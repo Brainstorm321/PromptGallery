@@ -1,6 +1,93 @@
 // prompts.js - public prompt gallery data.
 window.PROMPTS = [
   {
+    "id": "prompt-mx27kom4",
+    "title": "Untitled",
+    "titleZh": "修复旧物",
+    "author": "@清希AI笔记",
+    "category": "design",
+    "type": "Image",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mx27kom4.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "将主体置于纯白无缝背景中，利用 3D 渲染级光影重塑其初始材质（如高级皮革的哑光纹理、塑料组件的镜面反光）。一键抹除所有物理磨损、泥土污渍与岁月痕迹，恢复至全新出厂状态。强化立体光感与阴影过渡，提升整体商业精致度，直出符合顶配电商主图的标准图像。（原图位于左侧，修复后的图片位于右侧）16：9"
+  },
+  {
+    "id": "prompt-mx275mmt",
+    "title": "Untitled",
+    "titleZh": "杂物秒消失",
+    "author": "@清希AI笔记",
+    "category": [
+      "design",
+      "product"
+    ],
+    "type": "Image",
+    "tags": [
+      "design",
+      "product"
+    ],
+    "image": "assets/images/untitled-mx275mmu.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "智能识别并彻底抹除画面中的破坏性杂物及其投射的混乱阴影。激活AI像素级重建算法，深度解析并完美延展被遮挡的复杂背景（如高难度几何印花、编织纹理等）。强制补齐全局光照逻辑，无缝重建断裂的环境光影（如百叶窗投影），确保填补区域与原始画面在纹理、透视与光照上达成100%的物理级统一，拒绝任何PS涂抹痕迹。"
+  },
+  {
+    "id": "prompt-mx26yh7c",
+    "title": "Untitled",
+    "titleZh": "产品融图",
+    "author": "@清希AI笔记",
+    "category": "design",
+    "type": "Image",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mx26yh7c.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "精准提取目标产品并无缝置入新场景。强制启用全局光照（GI）计算，完美吸收环境双光源（如冷蓝光与暖橙光）形成立体反射。真实演算玻璃材质的透光率与折射率，并在承接面上投射带有液体色彩的物理焦散阴影（Caustics），彻底消除边缘抠图感，实现电影级空间光影融合。"
+  },
+  {
+    "id": "prompt-mx26qrja",
+    "title": "Untitled",
+    "titleZh": "产品光效",
+    "author": "@清希AI笔记",
+    "category": [
+      "design",
+      "product"
+    ],
+    "type": "Image",
+    "tags": [
+      "design",
+      "product"
+    ],
+    "image": "assets/images/untitled-mx26qrja.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "严格锁定主体外轮廓与原始暗调背景，一键激活X光源层透视图渲染模型。将产品外壳转化为半透明的黑透材质，清晰显露内部精密的散热铜管与电路结构。在三个风扇核心处注入极具能量感的霓虹双色动态光效（如电光蓝与核心橙），并在风扇周围生成符合空气动力学的悬浮发光粒子与高速旋转的光晕拉丝，呈现极具侵略性的硬核赛博状态。"
+  },
+  {
+    "id": "prompt-mx26jjdp",
+    "title": "Untitled",
+    "titleZh": "产品风格复刻",
+    "author": "@清希AI笔记",
+    "category": [
+      "design",
+      "product"
+    ],
+    "type": "Image",
+    "tags": [
+      "design",
+      "product"
+    ],
+    "image": "assets/images/untitled-mx26jjdp.webp",
+    "originalUrl": "https://weixin.qq.com/sph/ATe7Yo4UH2",
+    "prompt": "",
+    "promptZh": "提取参考图图1的环境特效与空间深度遮挡 Mask（蒙版）。将目标产品图2完美替换入特效中心，强制保留原始流体/烟雾对主体的前景遮挡关系。重构产品表面光线折射模型，使其100%匹配新场景的复杂环境光（如金属反光、丝绸漫反射），实现特效与实物的像素级物理融合。16：9"
+  },
+  {
     "id": "prompt-mx264ebh",
     "title": "Untitled",
     "titleZh": "产品转手绘",
