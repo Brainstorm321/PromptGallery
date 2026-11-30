@@ -1,6 +1,25 @@
 // prompts.js - public prompt gallery data.
 window.PROMPTS = [
   {
+    "id": "prompt-mx2iy8p4",
+    "title": "Untitled",
+    "titleZh": "云海世界",
+    "author": "@清希AI笔记",
+    "category": [
+      "scene",
+      "design"
+    ],
+    "type": "Image",
+    "tags": [
+      "scene",
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2iy8p4.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW6m6esxd1",
+    "prompt": "",
+    "promptZh": "将上传照片改造成“云海倒灌”。严格保留室内、车站、人物、家具、楼梯与建筑结构，从照片中真实通向外界的窗、门、地铁出口或走廊尽头，引入一层与外部天空相连的低空云海。云雾必须跨过门槛、台阶或窗框，沿地面低处缓慢铺开，绕过床脚、扶梯、行人与栏杆，形成正确遮挡和体积光；近处云薄而半透明，远处云厚并与山谷或天空无缝相连。人物脚部仍可辨认，空间不能被全部淹没。光线颜色由原照片决定，效果像罕见天气被真实相机拍到。不要烟雾机效果、仙侠宫殿、漂浮人物、云做成棉花、雷电、文字或水印。   16：9"
+  },
+  {
     "id": "prompt-mx2igxxi",
     "title": "Untitled",
     "titleZh": "平行世界",
