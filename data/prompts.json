@@ -1,5 +1,21 @@
 [
   {
+    "id": "prompt-mx2igxxi",
+    "title": "Untitled",
+    "titleZh": "平行世界",
+    "author": "@清希AI笔记",
+    "category": "design",
+    "type": "Image",
+    "access": "Free",
+    "tags": [
+      "design"
+    ],
+    "image": "assets/images/untitled-mx2igxxj.webp",
+    "originalUrl": "https://weixin.qq.com/sph/AW6m6esxd1",
+    "prompt": "",
+    "promptZh": "将上传照片改造成“平行世界撕裂口”。保留原人物、街道或自然环境不变，在画面中选择一条原本就存在的纵向结构——树干间隙、巷口、门缝、峡谷或建筑接缝——让该处像现实表层被从内部撕开。裂口边缘必须由原材质向外翻卷，能看到木纤维、砖灰、墙皮或土层厚度，并在地面投下可信阴影；裂口内部出现与原场景形成强烈反差、但拥有相同透视消失点的另一世界，例如白昼对深夜、旧城对未来、森林对星空。人物不复制、不变形，只作为尺度参照。裂口控制在画面15%—30%，其余仍是原始摄影。不要圆形传送门、魔法光圈、闪电、怪兽、满屏科幻元素、文字或水印。16：9"
+  },
+  {
     "id": "prompt-mx2hxjs1",
     "title": "Untitled",
     "titleZh": "天空之城",
