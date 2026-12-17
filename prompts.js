@@ -1,6 +1,21 @@
 // prompts.js - public prompt gallery data.
 window.PROMPTS = [
   {
+    "id": "backlit-picture-book-fantasy",
+    "title": "Backlit Picture Book Fantasy",
+    "titleZh": "逆光绘本奇幻",
+    "author": "@HaileyAILabs",
+    "category": "concept",
+    "type": "Image",
+    "tags": [
+      "x.com"
+    ],
+    "image": "assets/images/backlit-picture-book-fantasy-mxrywk4k.png",
+    "originalUrl": "https://x.com/HaileyAILabs/status/2132289200863199469?a=kU1mqSin0Lej-O09cvo&s=20      https://lhlgithub.github.io/frame-atlas/#style-215",
+    "prompt": "适合题材： 微缩冒险、森林童话、人与自然。\nSuitable genres: miniature adventure, forest fairy tales, humans and nature. \n\n梦幻森林、奇异生物、细腻毛羽、穿过树叶的金色阳光。\nDreamy forests, strange creatures, delicate feathers, golden sunlight filtering through the leaves.\n巨型幻想生物与微缩人物之间的尺度反差，让画面天然拥有故事感。\nThe contrast in scale between giant fantasy creatures and miniature figures naturally gives the visuals a sense of storytelling.\n\nHigh-quality 2D hand-drawn fantasy animation illustrations feature organic outlines and lively expressions, miniature figures and giant fantasy creatures creating a contrasting scale, layered directional feather brushstrokes, blue-green forests, moss, streams, wildflowers, and tall trees, creamy white and golden backlighting, delicate edge lighting, clear air layers, natural ecology, and gentle, dreamy cinematic compositions. Avoid plastic-feeling 3D models, coarse hair, terrifying monster designs, and excessive lighting.",
+    "promptZh": "高品质二维手绘奇幻动画电影插画，柔和有机的轮廓、简化但富有表情的人物五官；幻想生物采用夸张尺度与明确剪影，毛羽以层叠方向性笔触和边缘细丝表现，而非光滑塑胶。森林由高大树干、苔藓、枝叶、野花和溪水组成，前景微虚化，中景主体清晰，远景渐入蓝青色空气透视。冷青蓝森林阴影与奶油白、金黄逆光形成鲜明冷暖对比，局部光斑沿毛发和叶缘分布，绘画笔触细腻但不过度颗粒化；童话氛围明亮温柔，兼具微缩尺度和电影式空间构图。16：9"
+  },
+  {
     "id": "eastern-qinglan-gongbi-fantasy",
     "title": "Eastern Qinglan Gongbi Fantasy",
     "titleZh": "东方青蓝工笔幻想",
